@@ -24,7 +24,11 @@ betweendigital.com
 bidderstack.com
 bidmachine.io
 blueduckredapple.com
+api2.branch.io
+browser-intake-datadoghq.com
 buzzoola.com
+api.bytebrew.io
+platform.datazoom.io
 grs.dbankcloud.com
 datacollector-drru.dt.dbankcloud.ru
 cdn.diginetica.net
@@ -32,6 +36,7 @@ tracking-app.diginetica.net
 digitaltarget.ru
 g.doubleclick.net
 static.doubleclick.net
+improving.duckduckgo.com
 rtb.dynotech.io
 ms.dzen.ru
 easytomessage.com
@@ -39,6 +44,7 @@ everestop.io
 fpjs.io
 gadsme.com
 getads.ru
+collector.github.com
 gnezdo.ru
 gonet-ads.com
 fundingchoicesmessages.google.com
@@ -55,9 +61,11 @@ omes-sec.heytapmobile.com
 obus-in.dc.heytapmobile.com
 data.hicloud.com
 hybrid.ai
+i18n-pglstatp.com
 cs.ifedata.ru
 config.inmobi.com
 sdk.inmobi.com
+unif-id.ssp.inmobi.com
 inner-active.mobi
 intent.ai
 jitsu.ixbt.games
@@ -113,6 +121,8 @@ targetrtb.com
 tds.bid
 telecid.ru
 thecatmachine.com
+tiktokpangle.us
+tiktokpangle-b.us
 tns-counter.ru
 st.top100.ru
 trace-flow.ru
@@ -131,6 +141,7 @@ vungle.com
 a.wb.ru
 webvisor.com
 journal-bt.wildberries.ru
+stats.wp.com
 ad.intl.xiaomi.com
 appmetrica.yandex.com
 appmetrica.yandex.net
