@@ -14,6 +14,7 @@ mads.amazon-adsystem.com
 api2.amplitude.com
 sr-client-cfg.amplitude.com
 sg-fp.apitd.net
+appcpi.net
 applovin.com
 applvn.com
 cdn.appsflyer.com
@@ -30,6 +31,7 @@ blueduckredapple.com
 api2.branch.io
 vulcan3.branch.io
 browser-intake-datadoghq.com
+bstgms4y.com
 buzzoola.com
 api.bytebrew.io
 platform.datazoom.io
@@ -77,9 +79,11 @@ jitsu.ixbt.games
 jpush.cn
 jpush.io
 kimberlite.io
+lightindividual.com
 sp.linkssp.ru
 player.stats.live-video.net
 1e9fdf.rufio.hls.live-video.net
+7c0c12.rufio.hls.live-video.net
 ed1d0b.rufio.hls.live-video.net
 luxcdn.com
 ad.mail.ru
@@ -143,6 +147,7 @@ ads.twitch.tv
 iads.unity3d.com
 mediation.unity3d.com
 unityads.unity3d.com
+gateway-b.offerwall.unity3d.com
 upravel.com
 a.ussp.io
 uuidksinc.net
@@ -150,13 +155,16 @@ viadata.store
 mytop.live.vkvideo.ru
 apmplus.volces.com
 gator.volces.com
+tab.volces.com
 apmplus.ap-southeast-1.volces.com
 vungle.com
 a.wb.ru
 webvisor.com
 journal-bt.wildberries.ru
 stats.wp.com
+observability.x5.ru
 ad.intl.xiaomi.com
+tz.sec.xiaomi.com
 xoalt.com
 appmetrica.yandex.com
 mc.yandex.com
