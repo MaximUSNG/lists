@@ -1,5 +1,6 @@
 s1.bss.2gis.com
 360yield.com
+prod.cm.publishers.advertising.a2z.com
 ads.adfox.ru
 adhigh.net
 adlooxtracking.com
@@ -46,7 +47,9 @@ improving.duckduckgo.com
 rtb.dynotech.io
 ms.dzen.ru
 easytomessage.com
+telemetry.ecosoft.group
 everestop.io
+api.flocktory.com
 fpjs.io
 gadsme.com
 getads.ru
@@ -84,8 +87,10 @@ sp.linkssp.ru
 player.stats.live-video.net
 1e9fdf.rufio.hls.live-video.net
 7c0c12.rufio.hls.live-video.net
+8dfdde.rufio.hls.live-video.net
 ed1d0b.rufio.hls.live-video.net
 luxcdn.com
+magtorr.com
 ad.mail.ru
 rs.mail.ru
 top-fwz1.mail.ru
