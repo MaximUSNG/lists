@@ -11,6 +11,7 @@ xn--d1acj3b
 xn--j1aef
 xn--p1acf
 xn--p1ai
+yandex
 1cfresh.com
 1internet.tv
 1mi.media
@@ -52,6 +53,7 @@ aliexpress.com
 alkoteka.com
 all-sbor.net
 allsochi.info
+amediateka.tech
 arzamas.academy
 atomyze.tech
 autoforum.pro
@@ -101,8 +103,10 @@ deliciousoranges.com
 detmir.st
 diablozone.net
 diginetica.net
+dodois.io
 dodopizza.com
 dodostatic.net
+domclick.tech
 driveawaytaxi.org
 drobbox.pro
 drweb.by
@@ -122,8 +126,10 @@ envycdp.com
 epg.one
 esforce.com
 evrasia.rest
+express.ms
 f6.security
 facecast.io
+farpost.com
 findozor.net
 finforum.info
 fishki.net
@@ -177,6 +183,7 @@ jivochat.com
 jivosite.com
 jump.taxi
 kameleoon-russia.com
+kari.com
 kaspersky-labs.com
 kaspersky.com
 kijanka.org
@@ -193,6 +200,7 @@ krasnogorsk.info
 krasnoturinsk.me
 krskforum.com
 kudago.com
+labirint.org
 lada-granta.net
 lada-vesta.net
 lada.cc
@@ -205,7 +213,9 @@ lenta.com
 lenta.tech
 lexgarant.com
 lfstrm.tv
+licard.com
 limehd.tv
+litres.com
 livejournal.com
 livejournal.net
 livetex.me
@@ -235,6 +245,7 @@ ru.mmstat.com
 mobile-review.com
 moex.com
 more.tv
+mosmetro.tech
 motocitizen.info
 movika.com
 mp.world
@@ -242,9 +253,12 @@ mradx.net
 mts-ws.net
 mvk.com
 my.com
+mybook.io
+mybook.me
 mycdn.me
 myoffice.team
 myreviews.dev
+myshows.me
 mysku-st.net
 mysku.club
 naydex.net
@@ -280,6 +294,7 @@ ozon.market
 ozon.travel
 ozonru.me
 ozonusercontent.com
+pachca.com
 paywb.com
 peers.tv
 pepperrussia.com
@@ -300,6 +315,7 @@ rbsgate.com
 rbsuat.com
 reaviz.com
 ren.tv
+renins.com
 replain.cc
 reso-med.com
 restream-media.net
@@ -311,6 +327,7 @@ rozetked.me
 rsdn.org
 rt.com
 rttv.com
+rudeal.com
 rugpt.io
 ruhub.tv
 runcity.org
@@ -327,6 +344,7 @@ s7cdn.online
 saas-support.com
 say7.info
 sber-bank.by
+sber-zvuk.com
 sber.pro
 sber.world
 sber.ws
@@ -351,18 +369,24 @@ smartmed.pro
 smi2.net
 smolensk.ws
 smotreshka.tv
+sokolov.io
 sonata.club
 sourcecraft.dev
 sourcecraft.site
 spasibo.digital
 spasibo.market
 sputnik24.tv
+start.film
 static-storage.net
 stellarlabs.ai
+stepic.org
 stepik.net
 stepik.org
 stop-narko.info
 strana.com
+sunlight.net
+superjob.tech
+sutochno.com
 t-bank.by
 t-finance.group
 t-static-online.com
@@ -375,6 +399,7 @@ tarantool.io
 targetads.io
 taxiaid.org
 taxitax.org
+taxsee.com
 tbank-online.com
 tdev.by
 teleport.media
@@ -384,14 +409,17 @@ timeweb.com
 tinkoff-group.com
 tinkoff.ai
 tinkoffmobile.com
+tk-kit.com
 tochka.com
 tokenator.top
 tolstoycomments.com
+tpass.me
 tradedealer.net
 trbcdn.net
 trex.media
 tricolor.tv
 trpixs.com
+trueconf.me
 trworkshop.net
 tsargrad.tv
 turbopages.org
@@ -408,6 +436,7 @@ ura.news
 userapi.com
 userx.pro
 valday.com
+vgtrk.com
 vintera.tv
 vinteratv.com
 vitrina.tv
@@ -448,6 +477,7 @@ vkuservideo.net
 vmailru.net
 vmeste-rf.tv
 volganet.net
+volna.top
 volvocars.club
 vtb-direct.com
 vtb-russia.com
@@ -495,9 +525,9 @@ xn--90aifd0az.shop
 xn--b1aechhj6bof8g5a.site
 xn--d1abkf4ap.fun
 xn--h1ao.site
+ya-systems.tech
 ya.cc
 yads.tech
-yandex
 yandex-bank.net
 yandex.aero
 yandex.asia
@@ -541,6 +571,7 @@ yandex.sk
 yandex.so
 yandex.st
 yandex.sx
+yandex.taxi
 yandex.tj
 yandex.tm
 yandex.ua
@@ -559,6 +590,8 @@ yclients.com
 ydaev.online
 ymetrica1.com
 yndx.net
+youdo.com
+youdrive.today
 youla.io
 yudaevdesign.store
 yudaevschool24.shop
@@ -568,5 +601,6 @@ zen.me
 zenadservices.net
 zentotem.net
 zismo.biz
+zvooq.com
 zvuk-b2b.com
 zvuk.com
